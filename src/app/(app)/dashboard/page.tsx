@@ -1,4 +1,5 @@
-﻿'use client';
+'use client';
+export const instant = false;
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
@@ -100,9 +101,9 @@ export default function DashboardPage() {
       {/* KPI Cards */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <div className="rounded-xl border border-slate-800 bg-slate-900 p-5">
-          <p className="text-xs font-medium text-slate-400">Total ₹ at Risk</p>
+          <p className="text-xs font-medium text-slate-400">Total ? at Risk</p>
           <p className="mt-2 text-2xl font-bold text-orange-400">
-            ₹{totalRiskValue.toLocaleString('en-IN')}
+            ?{totalRiskValue.toLocaleString('en-IN')}
           </p>
         </div>
         <div className="rounded-xl border border-slate-800 bg-slate-900 p-5">
@@ -144,7 +145,7 @@ export default function DashboardPage() {
           {chartData.length > 0 && (
             <div className="rounded-xl border border-slate-800 bg-slate-900 p-6">
               <h3 className="mb-4 text-sm font-semibold text-white">
-                ₹ at Risk by City
+                ? at Risk by City
               </h3>
               <div className="h-64 w-full">
                 <ResponsiveContainer width="100%" height="100%">
@@ -225,7 +226,7 @@ export default function DashboardPage() {
                       </span>
                     </td>
                     <td className="p-3 text-right font-semibold text-white">
-                      ₹{Number(b.risk_value || 0).toLocaleString('en-IN')}
+                      ?{Number(b.risk_value || 0).toLocaleString('en-IN')}
                     </td>
                   </tr>
                 ))}
